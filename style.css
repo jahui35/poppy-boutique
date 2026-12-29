@@ -1,4 +1,29 @@
-h1{
+
+body{
+    background-color: #FFF6EF;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 32px;   /*may have to change to percentage to support phoen browser view*/
+    margin: 15px;
+}
+
+nav a{
+    color:#704634;
+    text-decoration: none;
+    font-family: 'Inter';
+    font-weight: 500;
+}
+
+hr{
+    width: 80%;
+    height: 2px; /*line weight*/
+    margin-top: 30px;
+}
+
+.main-page-title{
     font-size: 50px;
     text-align: center;
     font-family: 'Newsreader', 'Georgia', serif; /*georgia is backup font if the first one isnt available*/
@@ -7,30 +32,15 @@ h1{
     margin-bottom: 0px;
     color: #5E2626;
 }
-h2{ 
-    font-size: 15px;
+
+.sub-page-title{ 
+    font-size: 30px;
     text-align: center;
-    font-family: serif;
+    font-family: 'Newsreader', 'Georgia', serif; /*georgia is backup font if the first one isnt available*/
     font-weight: 100;
-    margin-top: 5px;
-    margin-bottom: 100px;
-}
-body{
-    background-color: #FFF6EF;
-}
-
-nav{
-    display: flex;
-    justify-content: center;
-    gap: 32px;   
-    margin: 18px;
-}
-
-nav a{
-    color:#704634;
-    text-decoration: none;
-    font-family: 'Inter'; /*have issue */
-    font-weight: 500; /*have issue */  
+    margin-top: 0px;
+    margin-bottom: 0px;
+    color: #5E2626;
 }
 
 .banner{
@@ -40,9 +50,39 @@ nav a{
     margin: 20px auto; /*top and bottom 20px margin, left and right auto adjust margin*/
 }
 
-.image-showcase{ /*cropped*/
-    width: 250px;
-    height: 350px;
-    object-fit: cover;
-    object-position: center;
+.brand-description{
+    width: 50%;
+    height: auto;
+    display: block;
+    margin: auto 40% 20px 10%; /*top right bottom left*/
+}
+
+.shop-now-button{
+    display: block;
+    margin-left:10%;
+    width: 170px;
+    height: 50px;
+    background-color: #FFCECE;
+    color:#5E2626;
+    font-family: 'Newsreader', 'Georgia', serif; /*georgia is backup font if the first one isnt available*/
+    font-weight: 100;
+    font-size: 20px;
+}
+
+.bottom-logo{
+    width: 90%;
+    margin-left: 10%;
+    height: auto;
+    font-size: 30px;
+    font-family: 'Newsreader', 'Georgia', serif; /*georgia is backup font if the first one isnt available*/
+    font-weight: 100;
+    color: #5E2626;
+}
+.bottom-subtext{
+    width:80%;
+    margin-left:10%;
+    font-size: 15px;
+    font-family: 'Newsreader', 'Georgia', serif; /*georgia is backup font if the first one isnt available*/
+    font-weight: 100;
+    color: #5E2626;
 }
