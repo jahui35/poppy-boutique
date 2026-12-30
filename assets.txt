@@ -1,0 +1,4 @@
+primary colour: #5E2626;
+secondary colour: #704634;
+primary font: 'Inter', 'Georgia', serif;
+secondary font: 'Newsreader', 'Georgia', serif;
